@@ -126,17 +126,23 @@ iosApp/
 
 ### - Главную страницу приложения
 <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/b58d9ee8-970a-46b2-8c7a-7bec197a1133" />
+
 ### - Поиск фильма по названию
 <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/5ac7ad56-2eeb-4df6-b377-5fc191a71094" />
-- Просмотр списка актеров и возможность оставить отзыв
+
+### - Просмотр списка актеров и возможность оставить отзыв
 <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/8f944eed-6bdd-4dff-8ddb-0c39c2777925" />
-- Похожие фильмы
+
+### - Похожие фильмы
 <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/a030e69e-c313-46a7-92e8-dbea9693eaa4" />
-- Настройки поиска
+
+### - Настройки поиска
 <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/7a3bf31c-a3da-4d7e-8b00-df68c441b0e0" />
-- Возможность смены оформления
+
+### - Возможность смены оформления
 <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/6e3662d2-ff84-4497-8d43-0c3d7ba17ec4" />
-- Коллекции фильмов### # - Коллекции фильмов
+
+### - Коллекции фильмов
 <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/7be4d2b0-94f6-4c39-abd3-e68bddc0c5de" />
 
 
