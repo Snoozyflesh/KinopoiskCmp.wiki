@@ -127,28 +127,31 @@ iosApp/
 ### - Главную страницу приложения (Пользователь должен открыть приложение)
 <img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/b58d9ee8-970a-46b2-8c7a-7bec197a1133" />
 
+
 ### - Поиск фильма по названию (Пользователь должен открыть приложение, перейти на вкладку поиска и вести название фильма в строке поиска)
 <img width="1639" height="557" alt="image" src="https://github.com/user-attachments/assets/4e525ce3-5fc1-4353-8977-af94c784a81f" />
+
 
 ### - Просмотр списка актеров и возможность оставить отзыв (Пользователь должен открыть приложение, перейти на вкладку поиска и вести название фильма в строке поиска, открыть фильм, далее:
 1. Пролистать до списка актеров и открыть карточку желаемого актера
 2. Пролистать до раздела с возможностью посмотреть отзывы)
-<img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/8f944eed-6bdd-4dff-8ddb-0c39c2777925" />
+<img width="624" height="185" alt="image" src="https://github.com/user-attachments/assets/4d2acea9-d8f4-4d3f-b510-9dce89d2f1a9" />
+
 
 ### - Похожие фильмы (Пользователь должен открыть приложение, перейти на вкладку поиска и вести название фильма в строке поиска, открыть фильм, далее пролистать до раздела с похожими фильмами)
-<img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/a030e69e-c313-46a7-92e8-dbea9693eaa4" />
+<img width="624" height="179" alt="image" src="https://github.com/user-attachments/assets/48d79f16-0231-473b-8e0d-f59ce1ffc5fe" />
+
 
 ### - Настройки поиска (Пользователь должен открыть приложение, перейти на вкладку поиска, нажать на кнопку настройки поиска, тогда откроется окно с настройками поиска по жанрам, году выпуска, возрасту, продолжительности, типу, рейтингу, региону)
-<img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/7a3bf31c-a3da-4d7e-8b00-df68c441b0e0" />
+<img width="624" height="188" alt="image" src="https://github.com/user-attachments/assets/fa2fcf21-edc8-4b34-b983-079041c8606d" />
 
 
 ### - Возможность смены оформления (Пользователь должен открыть приложение, нажать снизу на кнопку с изображением пользователя, которая ведет в меню настроек и прочего, там необходимо выбрать пункт оформление, после чего у пользователя будет возможность выбрать темную или светлую тему)
-<img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/6e3662d2-ff84-4497-8d43-0c3d7ba17ec4" />
+<img width="1287" height="558" alt="image" src="https://github.com/user-attachments/assets/8e855044-f9df-4210-a023-6e9e5df6fd6b" />
 
 
 ### - Коллекции фильмов (Пользователь должен открыть приложение, нажать снизу на кнопку с изображением лупы, которая ведет на страницу, где отображено: советуем посмотреть, категории и популярные сериалы, там необходимо выбрать искомую категорию, которая содержит коллекции фильмов)
-<img width="350" height="600" alt="image" src="https://github.com/user-attachments/assets/7be4d2b0-94f6-4c39-abd3-e68bddc0c5de" />
-
+<img width="624" height="212" alt="image" src="https://github.com/user-attachments/assets/57f1f9cb-2ef3-4768-999b-c67b658cd895" />
 
 
 
